@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #E9A3D4;
+}
+
+.main-div{
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 600px;
+    position: relative;
+}
+
+.container{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 10px;
+    padding-right: 100px;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    position: relative;
+}
+img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid wheat;
+}
+.box{
+    background-color: #D9FDD3;
+    width: 280px;
+    padding: 20px;
+    border-radius: 5px;
+    position: relative;
+    z-index: 10;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.129);
+}
+.box::before{
+    content: "";
+    position: absolute;
+    width: 50px;
+    z-index: -1;
+    height: 50px;
+    background-color: #D9FDD3;
+    top: -15px;
+    left: 0px;
+    rotate: 65deg;
+    border-radius: 1px;
+}
+.icons{
+    position: absolute;
+    right: -60px;
+    top: 20px;
+    padding: 0px;
+    border-radius: 50px;
+    background: rgb(233, 233, 233);
+    color: rgb(127, 127, 127);
+    width: 0px;
+    transition: visibility .5s, width .3s;
+    overflow: hidden;
+    transform: translateX(-30px);
+    z-index: 9;
+    cursor: pointer;
+}
+.icons i{
+    font-size: 5px;
+    transition: font-size .5s;
+}
+.container:hover .icons{
+overflow: visible;
+    transform: translateX(0px);
+width: 55px;
+padding: 4px;
+}
+.container:hover i{
+    font-size: 16px;
+}
+
+
+
+.emojis{
+    background-color: #ECE0E2;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 8px;
+    position: absolute;
+    top: 20px;
+    right: -40px;
+    visibility: hidden;
+    transition: top .3s ease;
+}
+.emojis span{
+    margin: 0 3px;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 50%;
+    transition: .3s;
+}
+.emojis i{
+    cursor: pointer;
+    padding: 5px;
+    height: 30px;
+    width: 30px;
+    border: 1px solid rgb(168, 166, 166);
+    border-radius: 50%;
+    transition: .3s;
+    color: rgb(77, 77, 77);
+}
+.emojis span:hover{
+    background-color: rgb(205, 205, 205);
+}
+.emojis i:hover{
+    background-color: rgb(205, 205, 205);
+}
+.show{
+     top: -18px;
+     visibility: visible;
+}
+.hide{
+    visibility: hidden;
+ top: 20px;
+}
+
+.expressions h6{
+    position: absolute;
+    font-size: 15px;
+    z-index: 100;
+    bottom: 30px;
+    left: 150px;
+    background-color: white;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.select{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    bottom: 0px;
+    visibility: hidden;
+    width: 300px;
+    background-color: rgb(245, 245, 245);
+    padding: 8px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.129);
+    cursor: pointer;
+    transition: all .2s;
+}
+.user{
+     display: flex; 
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.user h5{
+    margin: 5px 0;
+    font-weight: 300;
+}
+.select .selected-emojis h6{
+    font-size: 20px;
+    margin-right: 5px;
+}
+.select:hover{
+    background-color: rgb(238, 238, 238);
+}
+
+.show-select{
+    bottom: -40px;
+    visibility: visible;
+}
+.hide-select{
+    bottom: 0px;
+    visibility: hidden;
+}
